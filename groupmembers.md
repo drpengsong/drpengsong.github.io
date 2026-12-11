@@ -56,6 +56,8 @@
   table tr:nth-child(2n) {
     background-color: rgba(234, 246, 240, 0.5) !important;
   }
+</style>
+</style>
   /* 课题组成员照片统一尺寸 */
   td img[src*="pictures"] {
     width: 100px !important;
