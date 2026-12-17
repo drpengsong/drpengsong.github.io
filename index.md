@@ -217,7 +217,7 @@
 * [开源资料](/open_source)
 * [有用的工具](/tools)
 * [中国计算机学会推荐国际学术会议和期刊目录](https://www.ccf.org.cn/Academic_Evaluation/By_category/)
-* [中国人工智能学会推荐学术会议和期刊列表](https://caai.cn/index.php?s=/home/article/detail/id/4024.html)
+* [中国人工智能学会推荐学术会议和期刊列表](https://www.caai.cn/site/content/11659.html)
 * [清华大学计算机学科推荐学术会议和期刊列表](http://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf)
 * [中国自动化学会推荐学术会议、科技期刊目录](https://www.caa.org.cn/article/290/3225.html)
 * [中国电子学会高质量科技期刊分级目录（2026）](https://www.cie.org.cn/static/upload/file/20260902/1788313785967350.pdf)
