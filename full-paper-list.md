@@ -65,7 +65,6 @@
 1.  Changjia Wang#, <u>Peng Song*</u>, Chen Wang. Fast multi-view unsupervised feature selection via structure correlation guidance. ***Neurocomputing***, 2027,  715:135958  <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226033564" target="_blank">[PDF]</a>
 2. Jun Cao#, <u>Peng Song*</u>, Siqi Fu, Yifan Wang, Wenming Zheng. MIR-SER: Leveraging Multi-layer Intermediate Representations from ASR for Speech Emotion Recognition. ***IEEE Transactions on Computational Social Systems***, 2027,  <a href="https://ieeexplore.ieee.org/document/11739808" target="_blank">[PDF]</a>
 3. Yunpeng Zeng#, <u>Peng Song*</u>. MambaMVC: Learning State Space Model Enhanced Representation for Contrastive Multi-View Clustering. ***Neural Networks***, 2027, 205: 109400. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0893608026008580?via%3Dihub" target="_blank">[PDF]</a> <a href="https://github.com/yunpengZeng/MambaMVC" target="_blank">[code]</a> 
-<a href="https://authors.elsevier.com/c/1nscJ39HpSxPCu" target="_blank">[code]</a>
 4. Xingyu Wang,  Yun Jin, Yuxing Huang, Yong Ma, Maoshen Jia, <u>Peng Song</u>. Latent manifold rectification for low-resource multimodal speech-based Alzheimer’s disease detection. ***Computer Speech & Language***. 2027(103): 102057. <a href="https://authors.elsevier.com/c/1nscJ39HpSxPCu" target="_blank">[PDF]</a>
 
 **2026年**
